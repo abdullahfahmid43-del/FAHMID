@@ -21,3 +21,8 @@ https://youtu.be/WZxNwR7BGNE
 5. [PPT Master](https://github.com/hugohe3/ppt-master) — editable PowerPoint decks
 6. [video-use](https://github.com/browser-use/video-use) — raw footage to edited video
 7. [SkillSpector](https://github.com/NVIDIA/SkillSpector) — scan any repo before installing it
+
+## REA
+https://youtu.be/On-s3pCLZ88
+
+- [REA](https://github.com/morluto/rea) — Reverse Engineer Anything
